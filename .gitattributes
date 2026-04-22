@@ -1,0 +1,4 @@
+* text=auto
+*.dart linguist-language=Dart
+*.yaml linguist-language=YAML
+*.md linguist-language=Markdown
